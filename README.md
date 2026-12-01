@@ -15,6 +15,6 @@ Symmetric shadowcasting algorithm satisfies these properties:
 
 Seeing through diagonal walls can be toggled by "diag_block" flag.
 
-To install copy "symmetric_shadowcasting" folder into your res://addons folder.
+To install extract "symmetric_shadowcasting_cpp" folder into your "res://addons" folder.
 
 See example project for the implementation.  
