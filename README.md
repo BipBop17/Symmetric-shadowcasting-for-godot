@@ -1,5 +1,7 @@
 # Symmetrical Shadowcasting for godot
 
+<img width="751" height="557" alt="изображение" src="https://github.com/user-attachments/assets/2f98e2e4-4aa1-462e-8eb6-c1ce4740f592" />
+
 Line of sight algorithm by Albert Ford made in godot.
 https://www.albertford.com/shadowcasting/
 
