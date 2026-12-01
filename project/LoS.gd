@@ -1,6 +1,6 @@
 extends RefCounted
 class_name LoS
-## algorithm taken from https://www.albertford.com/shadowcasting/
+
 enum quads {NORTH, EAST, SOUTH, WEST}
 
 const BLOCK_SIGHT := 1 << 0
@@ -25,8 +25,7 @@ static func scan_iterative(quad:int, start_tile:Vector2i,map_width:int, map_flag
 		depths.remove_at(depths.size() - 1)
 		starts.remove_at(starts.size() - 1)
 		ends.remove_at(ends.size() - 1)
-		# Две (казалось бы всегда противоположные) переменные нужны,
-		# чтобы при первом прогоне, они обе были отрицательными
+		
 		var prev_visible: bool = false 
 		var prev_blocked: bool = false 
 
@@ -54,7 +53,6 @@ static func scan_iterative(quad:int, start_tile:Vector2i,map_width:int, map_flag
 				blocked = true
 			var visible: bool = (not blocked) and in_range
 
-			# Диагональная проверка, чтобы нельзя было смотреть через угол двух диагональных стен
 			var diag_blocked: bool = false
 			if (diag_block and visible):
 				var sx: int = signi(start_tile.x-real_x) 
@@ -82,7 +80,6 @@ static func scan_iterative(quad:int, start_tile:Vector2i,map_width:int, map_flag
 			if prev_blocked and visible:
 				start_slope = (2.0 * col - 1.0) / (2.0 * depth)
 			if prev_visible and !visible:
-				# новая ветка
 				depths.append(depth + 1)
 				starts.append(start_slope)
 				ends.append((2.0 * col - 1.0) / (2.0 * depth))

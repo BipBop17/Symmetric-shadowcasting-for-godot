@@ -90,7 +90,6 @@ func _recalc_vision():
 	for tile:Vector2i in tiles:
 		fogmap.set_cell(tile,0,Vector2i.ZERO)
 	for i in range(visible.size()):
-		#print(i)
 		var coord:Vector2i = Vector2i(i%map_width,i/map_width) + map_rect.position
 		if visible[i] == 1:
 			fogmap.set_cell(coord)

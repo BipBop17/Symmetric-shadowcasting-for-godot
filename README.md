@@ -1,5 +1,7 @@
 # Symmetrical Shadowcasting for godot
 
+<img width="751" height="557" alt="изображение" src="https://github.com/user-attachments/assets/2f98e2e4-4aa1-462e-8eb6-c1ce4740f592" />
+
 Line of sight algorithm by Albert Ford made in godot.
 https://www.albertford.com/shadowcasting/
 
@@ -15,6 +17,6 @@ Symmetric shadowcasting algorithm satisfies these properties:
 
 Seeing through diagonal walls can be toggled by "diag_block" flag.
 
-To install copy "symmetric_shadowcasting" folder into your res://addons folder.
+To install extract "symmetric_shadowcasting_cpp" folder into your "res://addons" folder.
 
 See example project for the implementation.  
